@@ -23,9 +23,9 @@ mean and variance of the computed function values.
  If any Error, correct it in code and execute again 
  Verify the generated results
 # CALCULATION 
-
-
+<img width="910" height="1280" alt="image" src="https://github.com/user-attachments/assets/7ec30dbf-2cf9-467c-8ceb-4ff0daf95cd9" />
+<img width="2160" height="2764" alt="WhatsApp Image 2026-12-29 at 9 21 27 AM" src="https://github.com/user-attachments/assets/223d783c-5233-45e5-9f87-2b4c41f24570" />
 # TABULATION 
-
-
+<img width="1600" height="1009" alt="WhatsApp Image 2026-12-29 at 9 21 15 AM" src="https://github.com/user-attachments/assets/f6d5d81c-e5c1-4a01-a2ca-d32ca1a1c035" />
 # RESULT 
+<img width="1600" height="912" alt="WhatsApp Image 2026-12-29 at 9 22 14 AM" src="https://github.com/user-attachments/assets/5d9c6156-59d5-4220-a585-d43e509a31f0" />
