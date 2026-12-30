@@ -29,3 +29,6 @@ mean and variance of the computed function values.
 <img width="1600" height="1009" alt="WhatsApp Image 2026-12-29 at 9 21 15 AM" src="https://github.com/user-attachments/assets/f6d5d81c-e5c1-4a01-a2ca-d32ca1a1c035" />
 # RESULT 
 <img width="1600" height="912" alt="WhatsApp Image 2026-12-29 at 9 22 14 AM" src="https://github.com/user-attachments/assets/5d9c6156-59d5-4220-a585-d43e509a31f0" />
+MARKS SPLITUP
+<img width="1600" height="734" alt="WhatsApp Image 2026-12-30 at 2 26 02 PM" src="https://github.com/user-attachments/assets/fc071d8a-c341-4406-a7c8-8ffbbca2e70f" />
+
